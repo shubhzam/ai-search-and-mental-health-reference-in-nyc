@@ -114,7 +114,7 @@ Pilot and batch commands reserve spend in PostgreSQL before every provider reque
 | `data/collection/` and `data/pilot/` | Historical raw bytes and ledgers, with collection plans |
 | `data/live/` | New raw bytes, capture receipts and batch plans |
 
-As of November 29, PostgreSQL holds **726 complete collection responses** across 200 distinct prompts, with 736 collection attempts and 17 pilot attempts. The original panel has 168 fully matched prompts. Neon, Hydrogen and Argon each have 48 complete responses; Carbon has 26. Today's first request was rejected for depleted Gemini prepaid credits; no new answers were collected. All 753 raw/error files passed the database/checksum audit. See [the collection summary](docs/collection-results.md), [the last successful run](docs/gemini4-daily/08-results-20261128.md) and [today's stopped-run report](docs/gemini4-daily/10-results-20261129.md).
+As of November 29, PostgreSQL holds **726 complete collection responses** across 200 distinct prompts, with 737 collection attempts and 17 pilot attempts. The original panel has 168 fully matched prompts. Neon, Hydrogen and Argon each have 48 complete responses; Carbon has 26. Today's first request was rejected for depleted Gemini prepaid credits; no new answers were collected. All 754 raw/error files passed the database/checksum audit. See [the collection summary](docs/collection-results.md), [the last successful run](docs/gemini4-daily/08-results-20261128.md) and [today's stopped-run report](docs/gemini4-daily/10-results-20261129.md).
 
 ### Start services and import history
 

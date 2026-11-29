@@ -88,7 +88,7 @@ The November 17 morning run saved 24 complete Gemini and OpenAI responses. Claud
 
 ## Verified inventory and storage
 
-The November 29 PostgreSQL/raw-file audit verified all 753 raw response files against stored checksums and parsed database response JSON. The database contains 736 collection attempts and 17 pilot attempts, including 726 complete collection responses. Pilot responses are counted separately. PostgreSQL uses the persistent project_postgres-data Docker volume. Migration 002 and the historical import have been applied locally, and live collection persists directly to PostgreSQL and data/live/.
+The November 29 PostgreSQL/raw-file audit verified all 754 raw response files against stored checksums and parsed database response JSON. The database contains 737 collection attempts and 17 pilot attempts, including 726 complete collection responses. Pilot responses are counted separately. PostgreSQL uses the persistent project_postgres-data Docker volume. Migration 002 and the historical import have been applied locally, and live collection persists directly to PostgreSQL and data/live/.
 
 | Model | Complete collection responses |
 |---|---:|
@@ -147,3 +147,5 @@ The requested one-time scheduled collection was cancelled and replaced by an imm
 ## November 29 stopped run
 
 The next twelve-question Neon/Hydrogen/Argon batch collected zero new answers. The first Neon request returned HTTP 402 for depleted prepaid credits; the shared run stopped before Hydrogen or Argon were called. The saved error and timestamps match PostgreSQL and local checksums. Added explicit HTTP 402 rejection handling and reconciled the one saved error without a new request, leaving no outstanding reservation. Thirty tests passed. All 36 assignments remain pending after funding; complete totals remain 726. See [the stopped-run report](gemini4-daily/10-results-20261129.md) for exact pending IDs and resume records.
+
+The November 29 08:43 EST user-requested retry also received HTTP 402 for depleted prepaid credits. It stopped after one linked Neon attempt without contacting the other models. The second error is preserved in PostgreSQL and local storage; all 754 raw/error files pass verification. No new responses were collected, and no reservations remain.
