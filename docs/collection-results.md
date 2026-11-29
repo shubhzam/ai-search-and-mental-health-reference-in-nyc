@@ -88,7 +88,7 @@ The November 17 morning run saved 24 complete Gemini and OpenAI responses. Claud
 
 ## Verified inventory and storage
 
-The November 28 PostgreSQL/raw-file audit verified all 752 raw response files against stored checksums and parsed database response JSON. The database contains 735 collection attempts and 17 pilot attempts, including 726 complete collection responses. Pilot responses are counted separately. PostgreSQL uses the persistent project_postgres-data Docker volume. Migration 002 and the historical import have been applied locally, and live collection persists directly to PostgreSQL and data/live/.
+The November 29 PostgreSQL/raw-file audit verified all 753 raw response files against stored checksums and parsed database response JSON. The database contains 736 collection attempts and 17 pilot attempts, including 726 complete collection responses. Pilot responses are counted separately. PostgreSQL uses the persistent project_postgres-data Docker volume. Migration 002 and the historical import have been applied locally, and live collection persists directly to PostgreSQL and data/live/.
 
 | Model | Complete collection responses |
 |---|---:|
@@ -143,3 +143,7 @@ The user selected twelve new matched prompts on Neon, Hydrogen and Argon only. A
 ## November 28 immediate run
 
 The requested one-time scheduled collection was cancelled and replaced by an immediate run on twelve new matched prompts for Neon, Hydrogen and Argon only. All 36 responses passed on their first attempts, bringing the selected models to 48 each and collection totals to 726. All 752 raw files matched PostgreSQL bodies and checksums, with valid new timestamps and no pending reservations. Completed-plan resume made zero provider calls. See [the November 28 results](gemini4-daily/08-results-20261128.md) for timing, usage estimates, storage and verification.
+
+## November 29 stopped run
+
+The next twelve-question Neon/Hydrogen/Argon batch collected zero new answers. The first Neon request returned HTTP 402 for depleted prepaid credits; the shared run stopped before Hydrogen or Argon were called. The saved error and timestamps match PostgreSQL and local checksums. Added explicit HTTP 402 rejection handling and reconciled the one saved error without a new request, leaving no outstanding reservation. Thirty tests passed. All 36 assignments remain pending after funding; complete totals remain 726. See [the stopped-run report](gemini4-daily/10-results-20261129.md) for exact pending IDs and resume records.

@@ -234,6 +234,22 @@ class DatabaseCLITests(unittest.TestCase):
         request.assert_not_called()
         self.assertEqual(self.rows(), [])
 
+    def test_prepaid_credit_rejection_is_saved_and_releases_reservation(self):
+        body = b'{"error":{"code":402,"status":"RESOURCE_EXHAUSTED","message":"Prepayment credits depleted"}}'
+
+        def reject(provider, key, options, capture):
+            capture(body, 402)
+
+        with patch.object(live, "request_search", side_effect=reject) as request:
+            self.assertEqual(self.run_batch()[0], 1)
+            self.assertEqual(self.run_batch()[0], 1)
+        request.assert_called_once()
+        self.assertEqual(self.rows(), [("rejected", 0, json.loads(body))])
+        self.assertEqual(self.rows("SELECT outcome FROM executions"), [("rejected",)])
+        saved = list(self.data.glob('live/collection/*/*/response.json'))
+        self.assertEqual(len(saved), 1)
+        self.assertEqual(saved[0].read_bytes(), body)
+
     def test_provider_error_body_and_explicit_retry(self):
         body = b'{"error":{"message":"fixture credit rejection"}}'
 

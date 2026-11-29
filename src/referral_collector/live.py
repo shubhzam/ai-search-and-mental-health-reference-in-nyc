@@ -11,7 +11,7 @@ from .persistence import (
 from .pilot_providers import observe, request_search
 from .storage import _save, _save_record, ensure_directory
 
-REJECTED_HTTP = {400, 401, 403, 404, 429}
+REJECTED_HTTP = {400, 401, 402, 403, 404, 429}
 
 
 class ResponseWriteError(OSError):
