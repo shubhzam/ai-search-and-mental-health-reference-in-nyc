@@ -189,3 +189,7 @@ REFERRAL_TEST_DATABASE_URL=postgresql://collector:local-dev@localhost:5432/colle
 ```
 
 See [the import and recovery design](docs/collection-db-import/04-automatic-persistence-and-recovery.md).
+
+## Analyze saved recommendations
+
+The analysis validates the saved collection, builds SQLite tables for the responses and referrals, and creates an offline D3 dashboard. See the [analysis setup and review rubric](analysis/README.md) for the rebuild command, comparison groups, and intake route checks.

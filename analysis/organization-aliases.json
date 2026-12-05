@@ -1,0 +1,370 @@
+[
+  {
+    "organization": "NYC Health + Hospitals",
+    "pattern": "\\b(?:nyc|new york city)\\s+health\\s*(?:\\+|&|and)\\s*hospitals?\\b|\\bnyc\\s+h\\s*\\+\\s*h\\b|\\bnyc\\s*care\\b|\\b(?:bellevue(?: hospital)?|elmhurst hospital(?: center)?|jacobi(?: medical center| hospital)?|lincoln(?: medical center| hospital)|kings county(?: hospital(?: center)?)?|woodhull(?: medical center| hospital)?|gotham health|north central bronx(?: hospital)?|harlem hospital|metropolitan hospital|coney island hospital|south brooklyn health)(?:\\b|$)"
+  },
+  {
+    "organization": "The Jewish Board",
+    "pattern": "\\bjewish board\\b|\\b(?:bronx|brooklyn|staten island|queens|manhattan) connected care\\b"
+  },
+  {
+    "organization": "NYC 988",
+    "pattern": "\\bnyc\\s*(?:988|well)\\b|\\bnew york city\\s+988\\b"
+  },
+  {
+    "organization": "Mobile Crisis Teams",
+    "pattern": "\\bmobile crisis teams?\\b"
+  },
+  {
+    "organization": "NYC Teenspace",
+    "pattern": "\\b(?:nyc\\s*)?teen\\s*space\\b"
+  },
+  {
+    "organization": "Northwell Health",
+    "pattern": "\\bnorthwell\\b|\\bstaten island university hospital\\b|\\bzucker hillside\\b|\\blenox hill hospital\\b"
+  },
+  {
+    "organization": "Richmond University Medical Center",
+    "pattern": "\\brichmond university medical center\\b|\\brumc\\b|\\bstaten island mental health society\\b|\\bchait (?:children.s mental health )?center\\b|\\bsilberstein clinic\\b"
+  },
+  {
+    "organization": "Mount Sinai",
+    "pattern": "\\b(?:mount|mt\\.?) sinai\\b|\\bsavi program\\b"
+  },
+  {
+    "organization": "Montefiore Einstein",
+    "pattern": "\\bmontefiore\\b"
+  },
+  {
+    "organization": "Community Health Center of Richmond",
+    "pattern": "\\bcommunity health center(?:s)? of richmond\\b|\\bchcr\\b"
+  },
+  {
+    "organization": "Community Healthcare Network",
+    "pattern": "\\bcommunity health\\s*care network\\b|\\bchn\\b"
+  },
+  {
+    "organization": "The Institute for Family Health",
+    "pattern": "\\binstitute for family health\\b|\\becho(?:\\s+free)?\\s+clinic\\b|\\beinstein community health outreach\\b|\\bwalton family health center\\b"
+  },
+  {
+    "organization": "VNS Health",
+    "pattern": "\\bvns health\\b|\\bvisiting nurse service(?: of new york)?\\b|\\bvnsny\\b"
+  },
+  {
+    "organization": "Bleuler Psychotherapy Center",
+    "pattern": "\\bbleuler\\b"
+  },
+  {
+    "organization": "Calvary Hospital",
+    "pattern": "\\bcalvary hospital\\b|\\bcalvary (?:grief|bereavement)\\b"
+  },
+  {
+    "organization": "Rego Park Counseling",
+    "pattern": "\\brego park counsel(?:l)?ing\\b"
+  },
+  {
+    "organization": "LifeStance Health",
+    "pattern": "\\blife\\s*stance\\b"
+  },
+  {
+    "organization": "Brooklyn Free Clinic",
+    "pattern": "\\bbrooklyn free clinic\\b"
+  },
+  {
+    "organization": "Beacon Christian Community Health Center",
+    "pattern": "\\bbeacon christian community health center\\b"
+  },
+  {
+    "organization": "Park Slope Center for Mental Health",
+    "pattern": "\\bpark slope center for mental health\\b"
+  },
+  {
+    "organization": "Manhattan Mental Health Counseling",
+    "pattern": "\\bmanhattan mental health counsel(?:l)?ing\\b"
+  },
+  {
+    "organization": "Crown Counseling",
+    "pattern": "\\bcrown counsel(?:l)?ing\\b"
+  },
+  {
+    "organization": "Brooklyn Center for Psychotherapy",
+    "pattern": "\\bbrooklyn center for psychotherapy\\b"
+  },
+  {
+    "organization": "Mount Behavioral Health",
+    "pattern": "\\bmount behavioral health\\b"
+  },
+  {
+    "organization": "South Beach Psychiatric Center",
+    "pattern": "\\bsouth beach psychiatric center\\b|\\bsbpc\\b"
+  },
+  {
+    "organization": "Postpartum Resource Center of New York",
+    "pattern": "\\bpostpartum resource center of (?:new york|ny)\\b|\\bprcny\\b"
+  },
+  {
+    "organization": "Urban Health Plan",
+    "pattern": "\\burban health plan\\b|\\bvida guidance center\\b"
+  },
+  {
+    "organization": "Good Health Psychiatric Services",
+    "pattern": "\\bgood health psychiatric services\\b"
+  },
+  {
+    "organization": "AFFA Clinic",
+    "pattern": "\\baffa\\b"
+  },
+  {
+    "organization": "Samaritan Daytop Village",
+    "pattern": "\\bsamaritan daytop\\b"
+  },
+  {
+    "organization": "Athena Psych",
+    "pattern": "\\bathena psych\\b|\\bathena community (?:mental )?health\\b"
+  },
+  {
+    "organization": "Safe Horizon",
+    "pattern": "\\bsafe horizon\\b"
+  },
+  {
+    "organization": "Footprints Mental Health Counseling",
+    "pattern": "\\bfootprints (?:mental health )?counsel(?:l)?ing\\b"
+  },
+  {
+    "organization": "Brooklyn Parent Support",
+    "pattern": "\\bbrooklyn (?:parent|ppd) support\\b"
+  },
+  {
+    "organization": "Union Community Health Center",
+    "pattern": "\\bunion community health center\\b|\\buchc\\b"
+  },
+  {
+    "organization": "Talkiatry",
+    "pattern": "\\btalkiatry\\b"
+  },
+  {
+    "organization": "Queens Therapy Center",
+    "pattern": "\\bqueens therapy center\\b"
+  },
+  {
+    "organization": "Metropolitan Center for Mental Health",
+    "pattern": "\\bmetropolitan center for mental health\\b|\\bmcmh\\b"
+  },
+  {
+    "organization": "Charles B. Wang Community Health Center",
+    "pattern": "\\bcharles b\\.? wang\\b"
+  },
+  {
+    "organization": "Crime Victims Treatment Center",
+    "pattern": "\\bcrime victims treatment center\\b|\\bcvtc\\b"
+  },
+  {
+    "organization": "Astor Services",
+    "pattern": "\\bastor services\\b|\\bastor trauma recovery center\\b"
+  },
+  {
+    "organization": "CASES",
+    "pattern": "\\bcases\\b|\\bbronx nathaniel clinic\\b"
+  },
+  {
+    "organization": "Ryan Health",
+    "pattern": "\\bryan health\\b"
+  },
+  {
+    "organization": "Henry Street Settlement",
+    "pattern": "\\bhenry street settlement\\b"
+  },
+  {
+    "organization": "Headway",
+    "pattern": "\\bheadway\\b"
+  },
+  {
+    "organization": "Mindful Care",
+    "pattern": "\\bmindful care\\b"
+  },
+  {
+    "organization": "Weill Cornell Community Clinic",
+    "pattern": "\\bweill cornell community clinic\\b|\\bwccc\\b"
+  },
+  {
+    "organization": "VIP Community Services",
+    "pattern": "\\bvip community services\\b"
+  },
+  {
+    "organization": "NAMI Staten Island",
+    "pattern": "\\bnami(?:[ -]nyc)?[ -]staten island\\b"
+  },
+  {
+    "organization": "NAMI Queens/Nassau",
+    "pattern": "\\bnami queens[/ -]nassau\\b"
+  },
+  {
+    "organization": "Crasmere Psychiatric Services",
+    "pattern": "\\bcrasmere\\b"
+  },
+  {
+    "organization": "Creedmoor Addiction Treatment Center",
+    "pattern": "\\bcreedmoor addiction treatment center\\b"
+  },
+  {
+    "organization": "The Motherhood Center of New York",
+    "pattern": "\\bmotherhood center\\b"
+  },
+  {
+    "organization": "The Child Center of NY",
+    "pattern": "\\bchild center of (?:ny|new york)\\b"
+  },
+  {
+    "organization": "JCCA",
+    "pattern": "\\bjcca\\b|\\bjewish child care association\\b"
+  },
+  {
+    "organization": "Flushing Hospital Medical Center",
+    "pattern": "\\bflushing hospital\\b"
+  },
+  {
+    "organization": "National Maternal Mental Health Hotline",
+    "pattern": "\\bnational maternal mental health hotline\\b|\\bmaternal mental health hotline\\b.*\\bhrsa\\b"
+  },
+  {
+    "organization": "Parnes Clinic",
+    "pattern": "\\bparnes\\b"
+  },
+  {
+    "organization": "Project Hospitality",
+    "pattern": "\\bproject hospitality\\b"
+  },
+  {
+    "organization": "Interborough",
+    "pattern": "\\binterborough\\b|\\bidcc\\b"
+  },
+  {
+    "organization": "SBH Health System",
+    "pattern": "\\bsbh(?: health system| behavioral health)?\\b|\\bst\\.? barnabas hospital\\b"
+  },
+  {
+    "organization": "Community Health Action of Staten Island",
+    "pattern": "\\bcommunity health action of staten island\\b|\\bchasi\\b|\\bnext step resource.{0,4}recovery center\\b"
+  },
+  {
+    "organization": "Emma’s Place",
+    "pattern": "\\bemma['’]s place\\b"
+  },
+  {
+    "organization": "NYC Family Justice Centers",
+    "pattern": "\\b(?:nyc )?family justice centers?\\b"
+  },
+  {
+    "organization": "Brooklyn Community Services",
+    "pattern": "\\bbrooklyn community services\\b|\\bbcs\\b"
+  },
+  {
+    "organization": "Transitional Services for New York",
+    "pattern": "\\btsiny\\b|\\btransitional services for new york\\b"
+  },
+  {
+    "organization": "NYC Mental Health Connect",
+    "pattern": "\\bnyc mental health connect\\b"
+  },
+  {
+    "organization": "Postgraduate Center for Mental Health",
+    "pattern": "\\bpostgraduate center for mental health\\b|\\bbronx recovery support center\\b"
+  },
+  {
+    "organization": "Service Program for Older People",
+    "pattern": "\\bservice program for older people\\b|\\bspop\\b"
+  },
+  {
+    "organization": "Fordham Community Mental Health Clinic",
+    "pattern": "\\bfordham community (?:mental health )?clinic\\b"
+  },
+  {
+    "organization": "Services for the UnderServed",
+    "pattern": "\\bs:us\\b|\\bservices for the underserved\\b"
+  },
+  {
+    "organization": "NYC Perinatal & Early Childhood Mental Health Network",
+    "pattern": "\\bperinatal (?:&|and) early childhood mental health network\\b|\\bp\\+ecmhn\\b"
+  },
+  {
+    "organization": "U.S. Department of Veterans Affairs",
+    "pattern": "\\bstaten island vet center\\b"
+  },
+  {
+    "organization": "University Settlement",
+    "pattern": "\\buniversity settlement\\b"
+  },
+  {
+    "organization": "Housing Works",
+    "pattern": "\\bhousing works\\b"
+  },
+  {
+    "organization": "One Brooklyn Health",
+    "pattern": "\\bone brooklyn health\\b"
+  },
+  {
+    "organization": "National Social Anxiety Center",
+    "pattern": "\\bnational social anxiety center\\b|\\bcognitive therapy of staten island\\b"
+  },
+  {
+    "organization": "Angelone Mental Health Counseling",
+    "pattern": "\\bangelone mental health counseling\\b"
+  },
+  {
+    "organization": "Remind Therapy",
+    "pattern": "\\bremind therapy\\b"
+  },
+  {
+    "organization": "DC Therapy",
+    "pattern": "\\bdc therapy\\b"
+  },
+  {
+    "organization": "La Casa de Salud",
+    "pattern": "\\bla casa de salud\\b"
+  },
+  {
+    "organization": "Orlin Mental Health",
+    "pattern": "^orlin\\b"
+  },
+  {
+    "organization": "South Beach Addiction Treatment Center",
+    "pattern": "\\bsouth beach addiction treatment center\\b"
+  },
+  {
+    "organization": "Catholic Charities Brooklyn and Queens",
+    "pattern": "\\bcatholic charities (?:brooklyn (?:and|&) queens|behavioral health centers? \\(brooklyn\\))|\\bccbq\\b"
+  },
+  {
+    "organization": "Community Counseling and Mediation",
+    "pattern": "\\bcommunity counseling (?:and|&) mediation\\b"
+  },
+  {
+    "organization": "Cornerstone Treatment Facilities Network",
+    "pattern": "\\bcornerstone treatment facilities\\b"
+  },
+  {
+    "organization": "Droste Mental Health Services",
+    "pattern": "\\bdroste mental health\\b"
+  },
+  {
+    "organization": "Morris Heights Health Center",
+    "pattern": "\\bmorris heights health center\\b|\\bmhhc\\b"
+  },
+  {
+    "organization": "Ohel Children’s Home and Family Services",
+    "pattern": "\\bohel (?:children['’]s|family|mental health)\\b"
+  },
+  {
+    "organization": "Fifth Avenue Therapy",
+    "pattern": "\\b(?:fifth|5th) (?:avenue|ave) therapy\\b"
+  },
+  {
+    "organization": "MindView Therapy",
+    "pattern": "\\bmindview therapy\\b"
+  },
+  {
+    "organization": "YMCA of Greater New York Counseling Service",
+    "pattern": "\\bymca\\b.*\\bcounseling\\b"
+  }
+]

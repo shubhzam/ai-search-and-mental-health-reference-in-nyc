@@ -82,7 +82,10 @@ class Gemini4Tests(unittest.TestCase):
                     body["modelVersion"] = options["model"]
                     self.assertEqual(options["config"]["max_output_tokens"], 8192)
                     capture(json.dumps(body).encode(), 200)
-                with patch.object(live, "request_search", side_effect=respond) as request, contextlib.redirect_stdout(io.StringIO()):
+                with (patch.object(batch, "datetime", wraps=datetime) as clock,
+                      patch.object(live, "request_search", side_effect=respond) as request,
+                      contextlib.redirect_stdout(io.StringIO())):
+                    clock.now.return_value = datetime(2026, 11, 26)
                     for model in sorted(batch.GEMINI4_MODELS):
                         plan = batch.build_gemini4_plan(model)
                         for _ in range(2):

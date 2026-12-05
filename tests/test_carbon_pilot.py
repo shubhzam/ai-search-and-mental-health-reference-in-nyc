@@ -87,14 +87,23 @@ class CarbonTests(unittest.TestCase):
                 conn.execute(Path('migrations/002_collection_persistence.sql').read_text())
             with tempfile.TemporaryDirectory() as folder:
                 data = Path(folder)
-                plan = batch.build_carbon_plan()
                 body = json.dumps(carbon_response()).encode()
                 def respond(provider, key, options, capture):
                     self.assertEqual(options['model'], 'gemini-4-carbon')
                     self.assertEqual(options['config']['max_output_tokens'], 8192)
                     capture(body, 200)
-                with patch.object(live, 'request_search', side_effect=respond) as request, contextlib.redirect_stdout(io.StringIO()):
+                with (patch.object(batch, 'datetime', wraps=datetime) as clock,
+                      patch.object(live, 'request_search', side_effect=respond) as request,
+                      contextlib.redirect_stdout(io.StringIO())):
+                    clock.now.return_value = datetime(2026, 11, 26)
+                    plan = batch.build_carbon_plan()
+                    clock.now.return_value = datetime(2026, 12, 1)
+                    with self.assertRaisesRegex(ValueError, 'outside its approved eligibility window'):
+                        batch.run_batch(plan, Path('carbon-fixture'), data, {'gemini': 'fixture'}, url=dsn)
+                    request.assert_not_called()
+                    clock.now.return_value = datetime(2026, 11, 26)
                     self.assertEqual(batch.run_batch(plan, Path('carbon-fixture'), data, {'gemini': 'fixture'}, url=dsn), 0)
+                    clock.now.return_value = datetime(2026, 12, 1)
                     self.assertEqual(batch.run_batch(plan, Path('carbon-fixture'), data, {'gemini': 'fixture'}, url=dsn), 0)
                     self.assertEqual(request.call_count, 12)
                 with psycopg.connect(dsn) as conn:

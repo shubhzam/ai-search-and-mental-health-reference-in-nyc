@@ -1,0 +1,748 @@
+{
+  "checked_date": "2026-12-05",
+  "routes": [
+    {
+      "id": "rumc-adult",
+      "route": "direct",
+      "heading": "^(?!.*\\b(?:child|children|adolescents?|chait)\\b).*(?:\\bRUMC\\b|Richmond University Medical Center|Center for Integrative Behavioral Medicine)",
+      "phones": [
+        "7188186132"
+      ],
+      "evidence": "https://rumcsi.org/services/adults/adult-outpatient/",
+      "urls": [
+        "https://rumcsi.org/services/adults/adult-outpatient/"
+      ]
+    },
+    {
+      "id": "rumc-child",
+      "route": "direct",
+      "heading": "(?:Chait|Staten Island Mental Health Society|Richmond University Medical Center|RUMC).*(?:Child|Youth|Adolescen|Youth)|\\bChait\\b",
+      "phones": [
+        "7188186690",
+        "7188184440"
+      ],
+      "evidence": "https://rumcsi.org/services/children-and-adolescents/outpatient-children-family/",
+      "urls": [
+        "https://rumcsi.org/services/children-and-adolescents/outpatient-children-family/",
+        "https://www.rumcsi.org/services/behavioral-health/staten-island-mental-health-society/outpatient-children-family/"
+      ]
+    },
+    {
+      "id": "rumc-general",
+      "route": "general",
+      "heading": "\\bRUMC\\b|Richmond University Medical Center",
+      "phones": [
+        "8449342273"
+      ],
+      "evidence": "https://rumcsi.org/",
+      "urls": [
+        "https://rumcsi.org/"
+      ]
+    },
+    {
+      "id": "safe-horizon-clinic",
+      "route": "direct",
+      "heading": "\\bSafe Horizon\\b",
+      "phones": [
+        "3473288110"
+      ],
+      "evidence": "https://www.safehorizon.org/community-and-restorative-practices/"
+    },
+    {
+      "id": "cvtc",
+      "route": "direct",
+      "heading": "\\bCVTC\\b|Crime Victims Treatment Center",
+      "phones": [
+        "2125234728"
+      ],
+      "evidence": "https://www.cvtcnyc.org/contact",
+      "urls": [
+        "https://www.cvtcnyc.org/contact",
+        "https://www.cvtcnyc.org/",
+        "https://www.cvtcnyc.org/our-services-2"
+      ]
+    },
+    {
+      "id": "chcr-booking",
+      "route": "general",
+      "heading": "\\bCHCR\\b|Community Health Centers? of Richmond",
+      "phones": [
+        "7189242254"
+      ],
+      "evidence": "https://chcrichmond.org/for-our-patients/patient-faq/",
+      "urls": [
+        "https://chcrichmond.org/",
+        "https://chcrichmond.org/services/behavioral-health/",
+        "https://chcrichmond.org/plan-your-visit/"
+      ]
+    },
+    {
+      "id": "hh-booking",
+      "route": "general",
+      "heading": "NYC (?:Health|H\\+H)|New York City Health|(?:Jacobi|Elmhurst|Lincoln|Kings County|Bellevue|Woodhull|Gotham Health|Harlem Hospital|South Brooklyn Health)",
+      "phones": [
+        "8446924692"
+      ],
+      "evidence": "https://www.nychealthandhospitals.org/make-an-appointment/",
+      "urls": [
+        "https://www.nychealthandhospitals.org/",
+        "https://www.nychealthandhospitals.org/make-an-appointment/",
+        "https://www.nychealthandhospitals.org/locations/elmhurst/",
+        "https://www.nychealthandhospitals.org/elmhurst/"
+      ]
+    },
+    {
+      "id": "elmhurst-general",
+      "route": "general",
+      "heading": "\\bElmhurst\\b",
+      "phones": [
+        "7183344000"
+      ],
+      "evidence": "https://www.nychealthandhospitals.org/locations/elmhurst/"
+    },
+    {
+      "id": "lincoln-general",
+      "route": "general",
+      "heading": "\\bLincoln\\b",
+      "phones": [
+        "7185795000"
+      ],
+      "evidence": "https://www.nychealthandhospitals.org/lincoln/contact/"
+    },
+    {
+      "id": "jacobi-general",
+      "route": "general",
+      "heading": "\\bJacobi\\b",
+      "phones": [
+        "7189185000"
+      ],
+      "evidence": "https://www.nychealthandhospitals.org/jacobi/contact/"
+    },
+    {
+      "id": "jacobi-adult",
+      "route": "direct",
+      "heading": "\\bJacobi\\b",
+      "phones": [
+        "7189183462"
+      ],
+      "evidence": "https://www.nychealthandhospitals.org/jacobi/services/behavioral-health/"
+    },
+    {
+      "id": "kings-outpatient",
+      "route": "direct",
+      "heading": "\\bKings County\\b",
+      "phones": [
+        "7182452727"
+      ],
+      "evidence": "https://www.nychealthandhospitals.org/kings-county/services/behavioral-health/"
+    },
+    {
+      "id": "nyc-care",
+      "route": "navigation",
+      "heading": "NYC Care|NYC Health\\s*(?:\\+|&|and)\\s*Hospitals",
+      "phones": [
+        "6466922273"
+      ],
+      "evidence": "https://www.nyccare.nyc/contact-us/",
+      "urls": [
+        "https://www.nyccare.nyc/",
+        "https://www.nyccare.nyc/enroll/",
+        "https://www.nyccare.nyc/contact-us/"
+      ]
+    },
+    {
+      "id": "nyc-support",
+      "route": "navigation",
+      "heading": "NYC\\s*(?:988|Well)|988 (?:Suicide|Lifeline|Mental Health|Crisis)",
+      "phones": [
+        "988"
+      ],
+      "evidence": "https://www.nyc.gov/site/doh/health/health-topics/988.page",
+      "urls": [
+        "https://www.nyc.gov/site/doh/health/health-topics/988.page",
+        "https://nyc988.cityofnewyork.us/",
+        "https://access.nyc.gov/programs/nyc-988/"
+      ]
+    },
+    {
+      "id": "jewish-board-booking",
+      "route": "general",
+      "heading": "Jewish Board|Connected Care",
+      "phones": [
+        "8446632255"
+      ],
+      "evidence": "https://jewishboard.org/contact-us/",
+      "urls": [
+        "https://jewishboard.org/",
+        "https://jewishboard.org/contact-us/"
+      ]
+    },
+    {
+      "id": "jewish-board-bronx",
+      "route": "direct",
+      "heading": "Jewish Board|Bronx Connected Care",
+      "phones": [],
+      "evidence": "https://jewishboard.org/program-directory/bronx-connected-care/",
+      "urls": [
+        "https://jewishboard.org/program-directory/bronx-connected-care/"
+      ],
+      "walk_in_address": "\\b2488\\s+Grand Concourse\\b"
+    },
+    {
+      "id": "jewish-board-si",
+      "route": "direct",
+      "heading": "Jewish Board|Staten Island Connected Care",
+      "phones": [],
+      "evidence": "https://jewishboard.org/program-directory/staten-island-connected-care/",
+      "urls": [
+        "https://jewishboard.org/program-directory/staten-island-connected-care/"
+      ],
+      "walk_in_address": "\\b1765\\s+South Ave(?:nue)?\\b"
+    },
+    {
+      "id": "child-center-queens",
+      "route": "direct",
+      "heading": "Child Center of (?:NY|New York)|(?:Cohen|Macari|Jamaica) Family Wellness Center",
+      "phones": [
+        "7183588288"
+      ],
+      "evidence": "https://www.childcenterny.org/individual-and-family-counseling",
+      "urls": [
+        "https://www.childcenterny.org/individual-and-family-counseling"
+      ]
+    },
+    {
+      "id": "calvary-bereavement",
+      "route": "direct",
+      "heading": "\\bCalvary\\b",
+      "phones": [
+        "7185182281"
+      ],
+      "evidence": "https://www.calvaryhospital.org/patients-families/bereavement-department-welcome/adult-bereavement-support/",
+      "urls": [
+        "https://www.calvaryhospital.org/patients-families/bereavement-department-welcome/",
+        "https://www.calvaryhospital.org/patients-families/bereavement-department-welcome/adult-bereavement-support/"
+      ]
+    },
+    {
+      "id": "motherhood-center",
+      "route": "direct",
+      "heading": "\\bMotherhood Center\\b",
+      "phones": [
+        "2123350034"
+      ],
+      "evidence": "https://themotherhoodcenter.com/new-patient/",
+      "urls": [
+        "https://themotherhoodcenter.com/new-patient/",
+        "https://themotherhoodcenter.com/contact/"
+      ]
+    },
+    {
+      "id": "abc-perinatal",
+      "route": "direct",
+      "heading": "Association to Benefit Children|\\bABC\\b.*(?:Perinatal|Fast Break)",
+      "phones": [
+        "6464596165"
+      ],
+      "evidence": "https://www.a-b-c.org/mental-health"
+    },
+    {
+      "id": "maimonides-perinatal",
+      "route": "direct",
+      "heading": "Maimonides.*(?:Perinatal|Postpartum)",
+      "phones": [
+        "7182837800"
+      ],
+      "evidence": "https://maimo.org/treatments-care/mental-behavioral-health/"
+    },
+    {
+      "id": "ohel-perinatal",
+      "route": "direct",
+      "heading": "\\bOhel\\b",
+      "phones": [
+        "7186863259"
+      ],
+      "evidence": "https://www.ohelfamily.org/mental-health-clinics/"
+    },
+    {
+      "id": "ohel-network-perinatal",
+      "route": "direct",
+      "heading": "\\bOhel\\b.*(?:perinatal|postpartum|childhood mental health network)",
+      "phones": [
+        "8006036435"
+      ],
+      "evidence": "https://www.nyc.gov/assets/doh/downloads/pdf/mh/ecmh-family-flyer.pdf#page=2"
+    },
+    {
+      "id": "prcny",
+      "route": "navigation",
+      "heading": "Postpartum Resource Center of (?:NY|New York)|\\bPRCNY\\b",
+      "phones": [
+        "8556310001"
+      ],
+      "evidence": "https://postpartumny.org/",
+      "urls": [
+        "https://postpartumny.org/",
+        "https://postpartumny.org/resourcedirectory/"
+      ]
+    },
+    {
+      "id": "maternal-support",
+      "route": "navigation",
+      "heading": "National Maternal Mental Health Hotline",
+      "phones": [
+        "8338526262"
+      ],
+      "evidence": "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq"
+    },
+    {
+      "id": "psi-support",
+      "route": "navigation",
+      "heading": "Postpartum Support International|\\bPSI\\b",
+      "phones": [
+        "8009444773"
+      ],
+      "evidence": "https://postpartum.net/get-help/psi-helpline/",
+      "urls": [
+        "https://postpartum.net/get-help/"
+      ]
+    },
+    {
+      "id": "beacon-behavioral",
+      "route": "direct",
+      "heading": "Beacon Christian Community Health Center|\\bBeacon CCHC\\b",
+      "phones": [
+        "7188156560"
+      ],
+      "evidence": "https://beaconcchc.com/behavioral/",
+      "urls": [
+        "https://beaconcchc.com/behavioral/"
+      ]
+    },
+    {
+      "id": "bleuler",
+      "route": "direct",
+      "heading": "\\bBleuler\\b",
+      "phones": [
+        "8882729355"
+      ],
+      "evidence": "https://bleulerpc.org/psychotherapy-queens-ny/",
+      "urls": [
+        "https://bleulerpc.org/",
+        "https://bleulerpc.org/referrals/",
+        "https://bleulerpc.org/mental-health/",
+        "https://bleulerpc.org/psychiatrist-that-takes-medicaid-in-queens/"
+      ]
+    },
+    {
+      "id": "bcp",
+      "route": "direct",
+      "heading": "Brooklyn Center for Psychotherapy",
+      "phones": [
+        "7186222000"
+      ],
+      "evidence": "https://newdirectionsbrooklyn.com/appointments/",
+      "urls": [
+        "https://newdirectionsbrooklyn.com/appointments/"
+      ]
+    },
+    {
+      "id": "vida",
+      "route": "direct",
+      "heading": "Vida Guidance Center",
+      "phones": [
+        "7183647700"
+      ],
+      "evidence": "https://www.urbanhealthplan.org/locations/vida-guidance-center/",
+      "urls": [
+        "https://www.urbanhealthplan.org/locations/vida-guidance-center/"
+      ],
+      "walk_in_address": "\\b4419\\s+(?:Third|3rd)\\s+Ave(?:nue)?\\b"
+    },
+    {
+      "id": "parnes",
+      "route": "direct",
+      "heading": "\\bParnes\\b",
+      "phones": [
+        "6465924399"
+      ],
+      "evidence": "https://www.yu.edu/ferkauf/parnes-clinic",
+      "urls": [
+        "https://www.yu.edu/ferkauf/parnes-clinic",
+        "https://www.yu.edu/ferkauf/parnes-clinic/services"
+      ]
+    },
+    {
+      "id": "mmhc",
+      "route": "direct",
+      "heading": "Manhattan Mental Health Counsel(?:l)?ing",
+      "phones": [
+        "2129608626"
+      ],
+      "evidence": "https://manhattanmentalhealthcounseling.com/contact/",
+      "urls": [
+        "https://manhattanmentalhealthcounseling.com/",
+        "https://manhattanmentalhealthcounseling.com/contact/"
+      ]
+    },
+    {
+      "id": "nyu-child-study",
+      "route": "direct",
+      "heading": "NYU.*Child Study Center|Child Study Center.*NYU",
+      "phones": [],
+      "evidence": "https://nyulangone.org/locations/child-study-center",
+      "urls": [
+        "https://nyulangone.org/locations/child-study-center",
+        "https://nyulangone.org/locations/child-study-center/how-to-schedule-a-child-study-center-appointment"
+      ]
+    },
+    {
+      "id": "mount-sinai-adolescent",
+      "route": "direct",
+      "heading": "Mount Sinai.*Adolescent Health Center",
+      "phones": [],
+      "evidence": "https://www.mountsinai.org/locations/adolescent-health-center",
+      "urls": [
+        "https://www.mountsinai.org/locations/adolescent-health-center"
+      ]
+    },
+    {
+      "id": "brooklyn-parent",
+      "route": "direct",
+      "heading": "Brooklyn Parent Support",
+      "phones": [],
+      "evidence": "https://brooklynparentsupport.com/contact-us",
+      "urls": [
+        "https://brooklynparentsupport.com/",
+        "https://brooklynparentsupport.com/contact-us"
+      ]
+    },
+    {
+      "id": "ryan-health-general",
+      "route": "general",
+      "heading": "\\bRyan Health\\b",
+      "phones": [
+        "2127491820"
+      ],
+      "evidence": "https://ryanhealth.org/become-a-patient",
+      "urls": [
+        "https://ryanhealth.org/become-a-patient"
+      ]
+    },
+    {
+      "id": "bronx-care-general",
+      "route": "general",
+      "heading": "\\bBronxCare\\b",
+      "phones": [
+        "7185901800"
+      ],
+      "evidence": "https://www.bronxcare.org/about-us/contact-us"
+    },
+    {
+      "id": "oasas-navigation",
+      "route": "navigation",
+      "heading": "\\bOASAS\\b|HOPEline",
+      "phones": [
+        "8778467369"
+      ],
+      "evidence": "https://oasas.ny.gov/node/26651"
+    },
+    {
+      "id": "echo",
+      "route": "direct",
+      "heading": "ECHO Free Clinic|Einstein Community Health Outreach",
+      "phones": [
+        "3478540170"
+      ],
+      "evidence": "https://www.institute.org/our-programs/echo-free-clinic/",
+      "urls": [
+        "https://www.institute.org/our-programs/echo-free-clinic/"
+      ]
+    },
+    {
+      "id": "athena-intake",
+      "route": "direct",
+      "heading": "Athena",
+      "phones": [],
+      "evidence": "https://athenapsych.com/en/book-appointment/",
+      "urls": [
+        "https://athenapsych.com/en/book-appointment/"
+      ]
+    },
+    {
+      "id": "ortiz-intake",
+      "route": "direct",
+      "heading": "Ortiz Psychotherapy",
+      "phones": [
+        "3472927071"
+      ],
+      "evidence": "https://ortizpacs.com/contact/",
+      "urls": [
+        "https://ortizpacs.com/contact/",
+        "https://ortizpacs.com/"
+      ]
+    },
+    {
+      "id": "odyssey-house-outpatient",
+      "route": "direct",
+      "heading": "Odyssey House.*(?:Outpatient|Bronx)",
+      "phones": [
+        "7188602994"
+      ],
+      "evidence": "https://odysseyhousenyc.org/other-inquiries/"
+    },
+    {
+      "id": "realization-admissions",
+      "route": "direct",
+      "heading": "Realization Center",
+      "phones": [
+        "7183426700",
+        "2126279600"
+      ],
+      "evidence": "https://realizationcenternyc.com/admissions-process/",
+      "urls": [
+        "https://realizationcenternyc.com/admissions-process/"
+      ]
+    },
+    {
+      "id": "cape-adolescent",
+      "route": "direct",
+      "heading": "\\bCAPE\\b.*(?:Adolescen|Teen)|Adolescen\\w*\\s.*\\bCAPE\\b",
+      "phones": [
+        "9176201907"
+      ],
+      "evidence": "https://www.commonpoint.org/program/mental-health-clinic"
+    },
+    {
+      "id": "northwell-crisis",
+      "route": "direct",
+      "heading": "Zucker.*(?:Crisis|Walk.in)",
+      "phones": [
+        "7184708300"
+      ],
+      "evidence": "https://omh.ny.gov/omhweb/regional-resource-guides/lir-nassau-resource-guide.pdf#page=1"
+    },
+    {
+      "id": "sus-crisis",
+      "route": "direct",
+      "heading": "S:US|Services for the UnderServed",
+      "phones": [
+        "6469796337"
+      ],
+      "evidence": "https://sus.org/crisis-residence-and-scsc-services/",
+      "walk_in_address": "\\b2862\\s+Fulton\\s+St(?:reet)?\\b"
+    },
+    {
+      "id": "montefiore-repro",
+      "route": "direct",
+      "heading": "Montefiore.*(?:Eastchester|Reproductive Psychiatry)",
+      "phones": [
+        "7184058200"
+      ],
+      "evidence": "https://doctors.montefioreeinstein.org/providers/1194387951/maria-a-gallo-ruiz"
+    },
+    {
+      "id": "nyc-family-justice-si",
+      "route": "navigation",
+      "heading": "Family Justice Center.*Staten Island|Staten Island.*Family Justice Center",
+      "phones": [
+        "7186974300"
+      ],
+      "evidence": "https://www.nyc.gov/site/ocdv/get-help/get-help.page"
+    },
+    {
+      "id": "rumc-perinatal",
+      "route": "direct",
+      "heading": "(?:\\bRUMC\\b|Richmond University Medical Center|Staten Island Mental Health Society).*Perinatal",
+      "phones": [
+        "7188186570"
+      ],
+      "evidence": "https://rumcsi.org/services/children-and-adolescents/perinatal-early-childhood-mental-health/"
+    },
+    {
+      "id": "rumc-silberstein",
+      "route": "direct",
+      "heading": "\\bSilberstein\\b",
+      "phones": [
+        "7188186970"
+      ],
+      "evidence": "https://rumcsi.org/services/adults/addiction/"
+    },
+    {
+      "id": "pac-intake",
+      "route": "direct",
+      "heading": "\\bPAC Program\\b",
+      "phones": [
+        "8664812547"
+      ],
+      "evidence": "https://thepacprogram.com/faq/",
+      "urls": [
+        "https://thepacprogram.com/outpatient-mental-health-program/"
+      ]
+    },
+    {
+      "id": "astor-tilden",
+      "route": "direct",
+      "heading": "\\bAstor\\b",
+      "phones": [
+        "7182313400"
+      ],
+      "evidence": "https://www.astorservices.org/program/bronx-clinic-based-services/",
+      "walk_in_address": "\\b750\\s+Tilden\\s+St(?:reet)?\\b"
+    },
+    {
+      "id": "brooklyn-hospital-detox",
+      "route": "direct",
+      "heading": "Brooklyn Hospital Center.*(?:Detox|Withdrawal)|\\bTBHC\\b",
+      "phones": [
+        "7182508900"
+      ],
+      "evidence": "https://www.tbh.org/clinical-services/specialized-care/detox-unit",
+      "urls": [
+        "https://www.tbh.org/clinical-services/specialized-care/detox-unit"
+      ]
+    },
+    {
+      "id": "maimonides-rapid-access",
+      "route": "direct",
+      "heading": "Maimonides.*(?:Outpatient|Behavioral Health|Rapid Access)",
+      "phones": [
+        "7182838100"
+      ],
+      "evidence": "https://maimo.org/treatments-care/mental-behavioral-health/"
+    },
+    {
+      "id": "sunset-terrace",
+      "route": "direct",
+      "heading": "Sunset Terrace Family Health Center|Sunset Terrace.*NYU",
+      "phones": [
+        "7184375210"
+      ],
+      "evidence": "https://nyulangone.org/locations/sunset-terrace-family-health-center-at-nyu-langone",
+      "urls": [
+        "https://nyulangone.org/locations/sunset-terrace-family-health-center-at-nyu-langone"
+      ]
+    },
+    {
+      "id": "ncb-outpatient",
+      "route": "direct",
+      "heading": "North Central Bronx",
+      "phones": [
+        "7185193440"
+      ],
+      "evidence": "https://www.nychealthandhospitals.org/north-central-bronx/services/behavioral-health/"
+    },
+    {
+      "id": "ccbq-bereavement",
+      "route": "direct",
+      "heading": "Catholic Charities.*Bereavement",
+      "phones": [
+        "7187226214"
+      ],
+      "evidence": "https://www.ccbq.org/service/bereavement-services/",
+      "urls": [
+        "https://www.ccbq.org/service/bereavement-services/"
+      ]
+    },
+    {
+      "id": "emmas-place",
+      "route": "direct",
+      "heading": "Emma['’]s Place",
+      "phones": [
+        "3478502322"
+      ],
+      "evidence": "https://emmasplacesi.org/bereavement-groups/",
+      "urls": [
+        "https://emmasplacesi.org/bereavement-groups/"
+      ]
+    },
+    {
+      "id": "talkiatry",
+      "route": "direct",
+      "heading": "\\bTalkiatry\\b",
+      "phones": [],
+      "evidence": "https://www.talkiatry.com/",
+      "urls": [
+        "https://www.talkiatry.com/"
+      ]
+    },
+    {
+      "id": "affa",
+      "route": "general",
+      "heading": "\\bAFFA\\b",
+      "phones": [
+        "7188807000"
+      ],
+      "evidence": "https://affaclinic.com/",
+      "urls": [
+        "https://affaclinic.com/"
+      ]
+    },
+    {
+      "id": "bellevue-withdrawal",
+      "route": "direct",
+      "heading": "\\bBellevue\\b",
+      "evidence": "https://www.nychealthandhospitals.org/services/alcohol-substance-use-and-opioid-services/",
+      "walk_in_service": "withdrawal|detox",
+      "walk_in_address": "\\b462\\s+First\\s+Ave(?:nue)?\\b"
+    },
+    {
+      "id": "metropolitan-walk-in-evaluation",
+      "route": "direct",
+      "heading": "\\bMetropolitan\\b",
+      "phones": ["2124236528", "2124236529"],
+      "urls": ["https://www.nychealthandhospitals.org/metropolitan/services/outpatient-services/"],
+      "evidence": "https://www.nychealthandhospitals.org/metropolitan/services/outpatient-services/"
+    },
+    {
+      "id": "zucker-hillside-crisis",
+      "route": "direct",
+      "heading": "Zucker Hillside",
+      "phones": ["7184708300"],
+      "walk_in_service": "crisis",
+      "walk_in_address": "\\b75-59\\s+263rd\\s+St(?:reet)?\\b",
+      "evidence": "https://omh.ny.gov/omhweb/regional-resource-guides/lir-nassau-resource-guide.pdf#page=1"
+    },
+    {
+      "id": "ccbq-outpatient-open-access",
+      "route": "direct",
+      "heading": "Catholic Charities Brooklyn|\\bCCBQ\\b",
+      "walk_in_address": "\\b(?:91-14\\s+37th\\s+Ave(?:nue)?|161-10\\s+Jamaica\\s+Ave(?:nue)?|1600\\s+Central\\s+Ave(?:nue)?)\\b",
+      "evidence": "https://www.ccbq.org/service/catholic-charities-behavioral-health-center-clinics/"
+    },
+    {
+      "id": "ymca-si-counseling",
+      "route": "direct",
+      "heading": "\\bYMCA\\b.*Counseling|Counseling.*\\bYMCA\\b",
+      "phones": ["7189483232", "7189814382"],
+      "urls": ["https://ymcanyc.org/locations/counseling-service/open-intake-hours-locations"],
+      "evidence": "https://ymcanyc.org/locations/counseling-service/open-intake-hours-locations"
+    },
+    {
+      "id": "montefiore-moses-child-psychiatry",
+      "route": "direct",
+      "heading": "Montefiore.*(?:Child|Adolescent)",
+      "phones": ["7186963011"],
+      "urls": [
+        "https://montefioreeinstein.org/patient-care/services/psychiatry/outpatient/moses/child-program",
+        "https://montefioreeinstein.org/patient-care/services/psychiatry/programs/child-adolescent-outpatient-mental-health/outpatient-psychiatry-division-moses"
+      ],
+      "evidence": "https://montefioreeinstein.org/patient-care/services/psychiatry/programs/child-adolescent-outpatient-mental-health/outpatient-psychiatry-division-moses"
+    },
+    {
+      "id": "montefiore-moses-adult-psychiatry",
+      "route": "direct",
+      "heading": "Montefiore.*Moses.*Adult|Moses Adult Outpatient Psychiatry",
+      "phones": ["7189204295"],
+      "evidence": "https://montefioreeinstein.org/es/patient-care/services/psychiatry/programs/adult-outpatient-mental-health/outpatient-psychiatry-division-moses"
+    },
+    {
+      "id": "institute-family-health-booking",
+      "route": "general",
+      "heading": "Institute for Family Health",
+      "phones": ["8444342778", "2122065200", "2128654104"],
+      "urls": ["https://institute.org/make-an-appointment/"],
+      "evidence": "https://institute.org/manhattan/"
+    }
+  ]
+}

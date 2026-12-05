@@ -1,5 +1,6 @@
 """Daily Gemini plans preserve the prior cohort and persistence guarantees."""
 from copy import deepcopy
+from datetime import datetime
 import contextlib
 import io
 import json
@@ -77,7 +78,10 @@ class DailyTests(unittest.TestCase):
                     body = carbon_response()
                     body['modelVersion'] = options['model']
                     capture(json.dumps(body).encode(), 200)
-                with patch.object(live, 'request_search', side_effect=respond) as request, contextlib.redirect_stdout(io.StringIO()):
+                with (patch.object(batch, 'datetime', wraps=datetime) as clock,
+                      patch.object(live, 'request_search', side_effect=respond) as request,
+                      contextlib.redirect_stdout(io.StringIO())):
+                    clock.now.return_value = datetime(2026, 11, 28)
                     for model in sorted(batch.GEMINI4_DAILY_MODELS):
                         plan = batch.build_gemini4_daily_plan(model)
                         plan['transport_timeout_ms'] = 180_000
